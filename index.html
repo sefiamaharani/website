@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sefia Maharani | Portofolio Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">SFARA</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">HOME</a></li>
+                <li><a href="#about">ABOUT ME</a></li>
+                <li><a href="#projects">PROJECTS</a></li>
+                <li><a href="#skills">SKILLS</a></li>
+            </ul>
+            <a href="download.pdf" class="btn-download">Download CV</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+             <h1 id="typing"></h1>
+
+            <script>
+                const texts = ["HI! I'M SEFIA", "CREATIVE THINKER", "PROBLEM SOLVER"];
+                let i = 0, j = 0, isDeleting = false;
+                const el = document.getElementById('typing');
+
+                (function type() {
+                const current = texts[i];
+                el.textContent = isDeleting ? current.slice(0, j--) : current.slice(0, j++);
+                
+                let delay = isDeleting ? 50 : 150;
+                if (!isDeleting && j === current.length) { 
+                    isDeleting = true; 
+                    delay = 1000; 
+                }
+                
+                if (isDeleting && j < 0) { 
+                    isDeleting = false; 
+                    i = (i + 1) % texts.length; 
+                    j = 0; 
+                }
+
+                setTimeout(type, delay);
+                })();
+            </script>
+
+            <h2>INFORMATICS STUDENT AT UNEJ</h2>
+            <p>
+                Saya Sefia Maharani, saya mahasiswa Informatika yang 
+                antusias dalam mempelajari dan mengembangkan teknologi di 
+                Fakultas Ilmu Komputer Universitas Jember. 
+            </p>
+
+            <div class="social-icons">
+                <a href="https://www.instagram.com/sfa.mhrn_?igsh=MTI4bWU4NDBhZGkzYg==" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://github.com/sefiamaharani" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/sefia-maharani-764632322?utm_source=
+                share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+            
+            <a href="#about" class="hero-btn">About Me</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="sefia.png" alt="Sefia">
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="about-container">
+            <div class="about-image">
+            <img src="sefiaa.png" alt="About Sefia">
+            </div>
+            <div class="about-text">
+            <h2>About Me</h2>
+            <p>
+                Saya mahasiswa Informatika dengan semangat besar untuk terus belajar dan berkembang di bidang teknologi. 
+                Saat ini, saya aktif di HMIF (Himpunan Mahasiswa Informatika), di mana saya berkontribusi dalam kegiatan 
+                organisasi sekaligus melatih kemampuan kepemimpinan dan kerja sama tim. 
+            </p>
+            <p>
+               Melalui aktivitas tersebut, saya belajar mengelola program kerja, berkomunikasi dengan berbagai pihak, 
+               serta mengasah keterampilan teknis secara berkelanjutan. Saya selalu bersemangat mencoba hal-hal baru 
+               dan berkomitmen untuk menghadirkan solusi teknologi yang bermanfaat di dunia nyata.
+            </p>
+            <a href="#projects" class="about-btn">See My Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>My Projects</h2>
+        <p class="projects-intro">
+            Ini beberapa project yang pernah saya buat, sekaligus jadi tempat saya belajar dan mengasah kemampuan di bidang pengembangan serta desain web.
+        </p>
+    
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="algo2.jpg" alt="Project Algo 2">
+                <h3>Project Algo 2</h3>
+                <p>2025 - Mata Kuliah Algoritma dan Pemrograman 2.  
+                Aplikasi sederhana untuk jual beli material bangunan, mencakup fitur katalog produk, pencarian, 
+                dan perhitungan total pembelian menggunakan algoritma dasar.</p>
+                <a href="https://github.com/alzaelf/projekalgo2.git" target="_blank" class="project-btn">View Project</a>
+            </div>
+            
+            <div class="project-card">
+                <img src="basda.jpg" alt="Project Basda">
+                <h3>Project Basda</h3>
+                <p>2025 - Mata Kuliah Basis Data.  
+                Sistem ini dirancang untuk mengelola penyewaan alat berat, mencakup data pelanggan, inventaris alat, 
+                jadwal penyewaan, serta laporan transaksi yang terhubung ke database relasional.</p>
+                <a href="https://github.com/tanbyhouse/Sipraja.git" target="_blank" class="project-btn">View Project</a>
+            </div>
+            
+            <div class="project-card">
+                <img src="pbo.jpg" alt="Project PBO">
+                <h3>Project PBO</h3>
+                <p>2025 - Mata kuliah Pemrograman Berorientasi Objek.  
+                Website ini dirancang untuk menjual produk brownies secara online, 
+                mencakup fitur katalog produk, keranjang belanja, serta manajemen pesanan 
+                dengan menerapkan konsep OOP seperti class, objek, dan inheritance.</p>
+                <a href="https://github.com/tanbyhouse/PBO_Tugas-Akhir.git" target="_blank" class="project-btn">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <img src="compiler.jpg" alt="Project Compiler">
+                <h3>Project Compiler</h3>
+                <p>2025 - Pelatihan Compiler.  
+                Pendalaman Materi Pemrograman Mahasiswa Informatika Fakultas 
+                Ilmu Komputer Universitas Jember melalui kegiatan COMPILER.</p>
+                <a href="https://github.com/lllyeaan/Compiler-Web" target="_blank" class="project-btn">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2>Skills</h2>
+
+        <div class="tools">
+            <h3>Tools</h3>
+            <div class="tools-icons">
+            <img src="vscode.png" alt="VS Code">
+            <img src="visualstudio.png" alt="Visual Studio">
+            <img src="postgres.png" alt="PostgreSQL">
+            <img src="github.png" alt="GitHub">
+            <img src="python.png" alt="Python">
+            <img src="csharp.png" alt="C#">
+            <img src="html.png" alt="HTML">
+            <img src="css.png" alt="CSS">
+            <img src="js.png" alt="JavaScript">
+            <img src="excel.png" alt="Excel">
+            <img src="canva.png" alt="Canva">
+            </div>
+        </div>
+
+        <div class="soft-skills">
+            <h3>Soft Skills</h3>
+            <div class="soft-grid">
+            <div class="soft-card">
+                <h4>Manajemen Waktu</h4>
+                <p>Mampu mengatur jadwal serta menyeimbangkan kegiatan akademik dan non-akademik agar semua tugas dapat selesai tepat waktu.</p>
+            </div>
+            <div class="soft-card">
+                <h4>Kerjasama Tim</h4>
+                <p>Mampu bekerja sama dengan anggota tim untuk mencapai hasil yang optimal, terbuka terhadap masukan, serta menciptakan lingkungan kerja yang mendukung.</p>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© Copyright <span class="highlight">Sefia Maharani</span> All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
